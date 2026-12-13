@@ -5,12 +5,14 @@ Trinity Blog Framework 的官方模块仓库，包含插件、小程序与主题
 在博客的「用户设置 → 插件市场」中填写推荐的官方模块源：
 
 ```text
-https://cdn.jsdelivr.net/gh/YurizonoMika/TrinityPlugins@main
+https://cdn.jsdelivr.net/gh/YurizonoMika/TrinityPlugins@latest
 ```
 
 GitHub 源码仓库：<https://github.com/YurizonoMika/TrinityPlugins>
 
-点击「获取模块列表」即可安装或更新模块。服务器会读取根目录的 `index.json`，下载对应的 ZIP，并在安装前校验 SHA-256。若直接使用 GitHub 仓库地址且 GitHub Raw 不可达，框架会自动回退到 jsDelivr。
+点击「获取模块列表」即可安装或更新插件、小程序与主题。服务器会读取根目录的 `index.json`，下载对应的 ZIP，并在安装前校验 SHA-256。
+
+>`@latest` 对应仓库最新的版本标签；更新模块后请创建一个新的语义化版本标签（例如 `v1.1.2`）并推送，以便 jsDelivr 刷新最新内容。
 
 ## 模块列表
 
