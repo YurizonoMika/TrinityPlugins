@@ -1,6 +1,6 @@
 # Trinity Plugins
 
-Trinity Blog Framework 的官方模块仓库。
+Trinity Blog Framework 的官方模块仓库，包含插件、小程序与主题。
 
 在博客的「用户设置 → 插件市场」中填写推荐的官方模块源：
 
@@ -33,6 +33,15 @@ GitHub 源码仓库：<https://github.com/YurizonoMika/TrinityPlugins>
 | Spark Pages | `spark-pages` | v1.0.1 | 小程序 | net:fetch, token | XML 驱动的 AI 可视化网页构建器（小程序版）：点阵画布设计、动画时间轴、页面脚本、AI 构建真实代码；打开=上传 .spark/.zip，保存/构建=下载。源自 YurizonoMika/spark-pages（Source-Available / 非商业许可）。 |
 | Switch 游戏库 | `switch-library` | v1.0.0 | 插件 | — | 展示 Nintendo Switch 游戏库（封面 / 名称 / 游玩时长）。数据来自站点已配置的 NSO 集成（nxapi）。 |
 | 内嵌网页 | `web-embed` | v1.0.0 | 插件 | — | 在帖子中插入网页（iframe）。宽度固定与文章一致，高度可自定义；加载前询问访问者，并支持在新窗口打开。 |
+
+## 主题列表
+
+| 名称 | ID | 版本 | 类型 | 说明 |
+| --- | --- | --- | --- | --- |
+| 终末地 · Endfield | `endfield` | v1.0.0 | 主题 | 基于 endfield-ui-skill 的终末地工业风主题：纸墨、信号黄、切角、宽体英文、粗体中文与 1px 细线。 |
+| Liquid Glass | `liquid-glass` | v2.0.5 | 主题 | Apple Liquid Glass 主题 |
+| Material Design 2 | `material-design-2` | v1.0.4 | 主题 | Material Design 2主题（说实话我感觉 MD2 比 MD3 好看，Android10 唉唉） |
+| Windows 11 Fluent | `win11-fluent` | v1.4.8 | 主题 | Windows 11 Fluent Design 风格主题 |
 
 ## 仓库结构
 

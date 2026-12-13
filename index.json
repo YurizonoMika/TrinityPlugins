@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Trinity Plugins",
   "description": "Trinity Blog Framework 官方模块仓库",
-  "updatedAt": "2026-12-13T12:30:42Z",
+  "updatedAt": "2026-12-13T13:07:04Z",
   "plugins": [
     {
       "id": "beian",
@@ -293,6 +293,56 @@
       "download": "plugins/web-embed/web-embed-1.0.0.zip",
       "sha256": "f336a4c9e957e99c6ef8f445c8fe2fc1b906df01a47b5d36d87c66fab1eb80f3",
       "size": 4339
+    }
+  ],
+  "themes": [
+    {
+      "id": "endfield",
+      "name": "终末地 · Endfield",
+      "version": "1.0.0",
+      "author": "YurizonoMika",
+      "description": "基于 endfield-ui-skill 的终末地工业风主题：纸墨、信号黄、切角、宽体英文、粗体中文与 1px 细线。",
+      "minSdkVersion": "",
+      "preview": "themes/endfield/preview.svg",
+      "download": "themes/endfield/endfield-1.0.0.zip",
+      "sha256": "44b3cd5b5bbe9e7207eb095a8fdd1ec9973d97fa68b3045e845b3bc8216ed361",
+      "size": 294401
+    },
+    {
+      "id": "liquid-glass",
+      "name": "Liquid Glass",
+      "version": "2.0.5",
+      "author": "YurizonoMika",
+      "description": "Apple Liquid Glass 主题",
+      "minSdkVersion": "",
+      "preview": "themes/liquid-glass/preview.svg",
+      "download": "themes/liquid-glass/liquid-glass-2.0.5.zip",
+      "sha256": "70942c2e2c43877a1511c4c20b4d898020322ef2679367184c9dc2e81cd9ee43",
+      "size": 8982
+    },
+    {
+      "id": "material-design-2",
+      "name": "Material Design 2",
+      "version": "1.0.4",
+      "author": "YurizonoMika",
+      "description": "Material Design 2主题（说实话我感觉 MD2 比 MD3 好看，Android10 唉唉）",
+      "minSdkVersion": "",
+      "preview": "themes/material-design-2/preview.svg",
+      "download": "themes/material-design-2/material-design-2-1.0.4.zip",
+      "sha256": "66b194dbca6350751773df3bc3e31844cb60ae9ad8f08ffe47a117aa00b2ba59",
+      "size": 7543
+    },
+    {
+      "id": "win11-fluent",
+      "name": "Windows 11 Fluent",
+      "version": "1.4.8",
+      "author": "YurizonoMika",
+      "description": "Windows 11 Fluent Design 风格主题",
+      "minSdkVersion": "",
+      "preview": "themes/win11-fluent/preview.svg",
+      "download": "themes/win11-fluent/win11-fluent-1.4.8.zip",
+      "sha256": "5db4f881b1048d4dba0ba8d5371472818ebd895c3aa9515b1ca85d11aeedca56",
+      "size": 7724
     }
   ]
 }
