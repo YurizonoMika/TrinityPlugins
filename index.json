@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "name": "Trinity Plugins",
+  "description": "Trinity Blog Framework 官方模块仓库",
+  "updatedAt": "2026-12-13T12:30:42Z",
+  "plugins": [
+    {
+      "id": "beian",
+      "name": "备案信息",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "在页脚展示网站备案信息（图标 + 备案号，可点击跳转）；在用户设置中提供「备案信息」设置项。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [
+        "storage"
+      ],
+      "miniapp": null,
+      "download": "plugins/beian/beian-1.0.0.zip",
+      "sha256": "14f647cd370e6b045e213bd4eb4cbf588f0a2efc6501ed9268989c24859c4ea9",
+      "size": 4710
+    },
+    {
+      "id": "deepseek-chat-xml",
+      "name": "DeepSeek 助手（XML 布局版）",
+      "version": "1.0.1",
+      "type": "plugin",
+      "description": "漂浮在页面右下角的 DeepSeek 聊天助手。布局与逻辑分离；API Key 直连，数据仅存本地服务器。",
+      "author": "CheeseSynx",
+      "minSdkVersion": "",
+      "permissions": [
+        "storage",
+        "net:fetch"
+      ],
+      "miniapp": null,
+      "download": "plugins/deepseek-chat-xml/deepseek-chat-xml-1.0.1.zip",
+      "sha256": "f4e44810bb6cac5c0511c9b8ae5f7d0958a5159d6efbddf077562de673392bbf",
+      "size": 10053
+    },
+    {
+      "id": "footer-demo",
+      "name": "页脚示例",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "在底部版权栏插入内容的示例插件。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [],
+      "miniapp": null,
+      "download": "plugins/footer-demo/footer-demo-1.0.0.zip",
+      "sha256": "ed83038248c52998de44fb88630124c4d70cdf14090b74dd27c7ad71dc9b19d0",
+      "size": 1163
+    },
+    {
+      "id": "gallery",
+      "name": "图库",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "图片图库：可自选图片的轮播小组件（多种切换动画）+ 图库页面（上传/下载/编辑/存储管理）。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [
+        "storage"
+      ],
+      "miniapp": null,
+      "download": "plugins/gallery/gallery-1.0.0.zip",
+      "sha256": "bb2ad18484fdba440f742b3c9ce19af293e9bc3863b411191d323a30c35eacaa",
+      "size": 12221
+    },
+    {
+      "id": "github-projects",
+      "name": "GitHub 项目",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "展示 GitHub 仓库卡片（封面 / 描述 / Star / Fork / 语言），可在小组件里配置仓库列表与可选 Token。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [
+        "net:fetch",
+        "storage"
+      ],
+      "miniapp": null,
+      "download": "plugins/github-projects/github-projects-1.0.0.zip",
+      "sha256": "72f9b6ffda6d45683eeb686f8663d487247f8d218aaf0c1e8b65ef9e1de56cc7",
+      "size": 8401
+    },
+    {
+      "id": "guess-number",
+      "name": "猜数字",
+      "version": "1.0.0",
+      "type": "miniapp",
+      "description": "1–100 猜数字小游戏，最佳纪录保存在站点服务器。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "1.5.0",
+      "permissions": [
+        "storage"
+      ],
+      "miniapp": {
+        "icon": "star",
+        "accent": "#6750a4",
+        "summary": "挑战最少步数，最佳纪录存在站点服务器",
+        "launch": "both"
+      },
+      "download": "plugins/guess-number/guess-number-1.0.0.zip",
+      "sha256": "96c907ce562e3fa8d6f1c84b55775fd6e3688350b7603baada07ba5e66d4a83d",
+      "size": 3384
+    },
+    {
+      "id": "hello-plugin",
+      "name": "Hello Plugin",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "示例插件：包含一个小组件、一个帖子模块、一个数据源、一个页面和编辑器工具。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [
+        "posts:read"
+      ],
+      "miniapp": null,
+      "download": "plugins/hello-plugin/hello-plugin-1.0.0.zip",
+      "sha256": "4cad367074bb398e9027bd9c3b4f6a2feff40a8bf1382998c7243eac6bd420da",
+      "size": 2175
+    },
+    {
+      "id": "interactive-form",
+      "name": "互动表单",
+      "version": "1.3.1",
+      "type": "plugin",
+      "description": "在帖子中插入单选 / 多选 / 打分题互动表单；在用户设置页统一查看表单与填写数据（管理员可见全部用户）。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [
+        "storage"
+      ],
+      "miniapp": null,
+      "download": "plugins/interactive-form/interactive-form-1.3.1.zip",
+      "sha256": "16cafbbd7f48d24cf0aa586b90a34aecbf7b9a55a40a42aa54922e22de6e1d8d",
+      "size": 14447
+    },
+    {
+      "id": "kimi-fight",
+      "name": "基米斗",
+      "version": "1.0.6",
+      "type": "miniapp",
+      "description": "水墨风猫咪格斗游戏《基米斗》单机版：本地对战电脑，四只基米猫可选。移植自腾讯 Craft 分享作品（file.craft.qq.com/prodqq/share/4akfx8xs2p_2kxw432ell），在线对战已移除。仅供学习交流，禁止商业用途。",
+      "author": "Tencent Craft 分享作品（Trinity 小程序移植）",
+      "minSdkVersion": "1.5.0",
+      "permissions": [],
+      "miniapp": {
+        "icon": "sources/game/art/wordmark.png",
+        "accent": "#3e291a",
+        "summary": "水墨猫咪格斗，本地对战电脑！",
+        "launch": "both",
+        "fullscreen": true,
+        "layout": "bleed"
+      },
+      "download": "plugins/kimi-fight/kimi-fight-1.0.6.zip",
+      "sha256": "4b7c4bd5f1e125e9268808281eeee99d8c43566da74cb0ac852a35387031bd91",
+      "size": 22866355
+    },
+    {
+      "id": "lottery",
+      "name": "抽奖",
+      "version": "1.1.0",
+      "type": "plugin",
+      "description": "在帖子中插入抽奖模块：支持可选参与口令、QQ/邮箱参与、奖品等级与自动开奖；后台可修正参与昵称。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "1.3.0",
+      "permissions": [
+        "storage"
+      ],
+      "miniapp": null,
+      "download": "plugins/lottery/lottery-1.1.0.zip",
+      "sha256": "14ab4e397b49f9aed49aa6fa331289a096db5dc23b2da8752d6c8cfe9650c751",
+      "size": 15143
+    },
+    {
+      "id": "music-player",
+      "name": "音乐播放器",
+      "version": "1.1.1",
+      "type": "plugin",
+      "description": "顶栏音乐胶囊 + 灵动岛式播放器卡片：封面 / 曲名 / 作者 / 播放控件 / 进度条，支持播放列表、LRC 歌词、管理员音乐 / 空间管理；自动播放被浏览器阻止时可从通知中恢复。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "1.4.0",
+      "permissions": [
+        "storage",
+        "notifications:send"
+      ],
+      "miniapp": null,
+      "download": "plugins/music-player/music-player-1.1.1.zip",
+      "sha256": "2fc8d0f2b023cae0de0b2ce22d05eee64dff6215185f36f67ddd23088916ee14",
+      "size": 41865
+    },
+    {
+      "id": "plugin-stats",
+      "name": "插件统计",
+      "version": "1.1.0",
+      "type": "plugin",
+      "description": "展示当前已安装 / 已启用的插件数量与启用列表。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [],
+      "miniapp": null,
+      "download": "plugins/plugin-stats/plugin-stats-1.1.0.zip",
+      "sha256": "d3352e76bd2e677f138f3421a7cddd25e3db75ab34e393b018b434fe967095cf",
+      "size": 3652
+    },
+    {
+      "id": "public-api-demo",
+      "name": "Public API Demo",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "演示插件如何向外暴露 API 端点",
+      "author": "you",
+      "minSdkVersion": "1.2.0",
+      "permissions": [
+        "token"
+      ],
+      "miniapp": null,
+      "download": "plugins/public-api-demo/public-api-demo-1.0.0.zip",
+      "sha256": "1036f0c03c828924c16de949e98000e15016b7b4ae505c2ef1ee7077a336a035",
+      "size": 1083
+    },
+    {
+      "id": "seia-runner",
+      "name": "圣娅快跑",
+      "version": "1.0.2",
+      "type": "miniapp",
+      "description": "《蔚蓝档案》同人横版跑酷：控制百合园圣娅躲避巧乐兹与雪碧瓶，挑战最高分！原作 VanillaNahida/seia-runner，仅供学习交流，禁止商业用途。",
+      "author": "VanillaNahida（Trinity 小程序移植）",
+      "minSdkVersion": "1.5.0",
+      "permissions": [],
+      "miniapp": {
+        "icon": "sources/img/seia-runner.png",
+        "accent": "#1f6f4a",
+        "summary": "躲巧乐兹、避雪碧瓶，挑战最高分！",
+        "launch": "both",
+        "fullscreen": true,
+        "layout": "bleed"
+      },
+      "download": "plugins/seia-runner/seia-runner-1.0.2.zip",
+      "sha256": "9e4ec02b023a5c78ba6e2983b9c2e17265d0a0a093b1df1f967974eb32bd1694",
+      "size": 19148706
+    },
+    {
+      "id": "spark-pages",
+      "name": "Spark Pages",
+      "version": "1.0.1",
+      "type": "miniapp",
+      "description": "XML 驱动的 AI 可视化网页构建器（小程序版）：点阵画布设计、动画时间轴、页面脚本、AI 构建真实代码；打开=上传 .spark/.zip，保存/构建=下载。源自 YurizonoMika/spark-pages（Source-Available / 非商业许可）。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "1.7.0",
+      "permissions": [
+        "net:fetch",
+        "token"
+      ],
+      "miniapp": {
+        "icon": "sources/spark.svg",
+        "accent": "#6750a4",
+        "summary": "XML 驱动的 AI 可视化网页构建器",
+        "launch": "both",
+        "fullscreen": true,
+        "layout": "bleed"
+      },
+      "download": "plugins/spark-pages/spark-pages-1.0.1.zip",
+      "sha256": "85b8a76fa410279940f45bd8f6a2481eb96309e7f227ebd48ab99d144cd28473",
+      "size": 532777
+    },
+    {
+      "id": "switch-library",
+      "name": "Switch 游戏库",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "展示 Nintendo Switch 游戏库（封面 / 名称 / 游玩时长）。数据来自站点已配置的 NSO 集成（nxapi）。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [],
+      "miniapp": null,
+      "download": "plugins/switch-library/switch-library-1.0.0.zip",
+      "sha256": "4461b93ecd4d6ca52381b396d9f7ab3ed39de82cb5d0f325167eb67626993ed4",
+      "size": 5351
+    },
+    {
+      "id": "web-embed",
+      "name": "内嵌网页",
+      "version": "1.0.0",
+      "type": "plugin",
+      "description": "在帖子中插入网页（iframe）。宽度固定与文章一致，高度可自定义；加载前询问访问者，并支持在新窗口打开。",
+      "author": "YurizonoMika",
+      "minSdkVersion": "",
+      "permissions": [],
+      "miniapp": null,
+      "download": "plugins/web-embed/web-embed-1.0.0.zip",
+      "sha256": "f336a4c9e957e99c6ef8f445c8fe2fc1b906df01a47b5d36d87c66fab1eb80f3",
+      "size": 4339
+    }
+  ]
+}
