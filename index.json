@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Trinity Plugins",
   "description": "Trinity Blog Framework 官方模块仓库",
-  "updatedAt": "2026-12-13T13:07:04Z",
+  "updatedAt": "2026-12-13T13:55:48.899450Z",
   "plugins": [
     {
       "id": "beian",
@@ -343,6 +343,18 @@
       "download": "themes/win11-fluent/win11-fluent-1.4.8.zip",
       "sha256": "5db4f881b1048d4dba0ba8d5371472818ebd895c3aa9515b1ca85d11aeedca56",
       "size": 7724
+    },
+    {
+      "id": "windows-98",
+      "name": "Windows 98",
+      "version": "1.0.0",
+      "author": "YurizonoMika",
+      "description": "经典 Windows 98 桌面：青绿色背景、灰色立体窗口、渐变蓝标题栏、凹陷输入框与像素风控件。支持经典蓝、云杉绿与紫罗兰配色。",
+      "minSdkVersion": "",
+      "preview": "themes/windows-98/preview.svg",
+      "download": "themes/windows-98/windows-98-1.0.0.zip",
+      "sha256": "b0d13610d52778148d73ea0655dbeb769747e23de86d428160b2bb4a30677db0",
+      "size": 3691
     }
   ]
 }

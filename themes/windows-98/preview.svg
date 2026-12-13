@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <defs><linearGradient id="title"><stop stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/></linearGradient></defs>
+  <rect width="640" height="400" fill="#008080"/>
+  <g font-family="Tahoma,Arial,sans-serif">
+    <rect x="48" y="32" width="548" height="310" fill="#000" opacity=".35"/>
+    <path d="M42 26h548v310H42z" fill="#c0c0c0" stroke="#fff" stroke-width="2"/>
+    <path d="M589 26v310H42" fill="none" stroke="#000" stroke-width="2"/>
+    <rect x="47" y="31" width="538" height="30" fill="url(#title)"/>
+    <rect x="53" y="38" width="15" height="16" fill="#fff"/>
+    <text x="78" y="52" fill="#fff" font-size="17" font-weight="bold">Trinity — Windows 98</text>
+    <rect x="557" y="36" width="22" height="21" fill="#c0c0c0" stroke="#fff"/>
+    <path d="m563 41 10 11m0-11-10 11" stroke="#000" stroke-width="2"/>
+    <text x="59" y="85" font-size="14">File　Edit　View　Help</text>
+    <path d="M52 96h528" stroke="#808080"/><path d="M52 97h528" stroke="#fff"/>
+    <rect x="62" y="111" width="505" height="135" fill="#fff" stroke="#808080" stroke-width="2"/>
+    <text x="80" y="145" font-size="25" font-weight="bold">Welcome to your desktop.</text>
+    <text x="80" y="175" font-size="15">Classic windows. Familiar details.</text>
+    <text x="80" y="206" font-size="14" fill="#000080">Blog · Plugins · Themes</text>
+    <g fill="#c0c0c0" stroke="#fff" stroke-width="2"><rect x="322" y="265" width="112" height="34"/><rect x="446" y="265" width="112" height="34"/></g>
+    <path d="M433 265v34H322m235-34v34H446" fill="none" stroke="#000" stroke-width="2"/>
+    <text x="359" y="288" font-size="14">OK</text><text x="479" y="288" font-size="14">Cancel</text>
+    <text x="63" y="322" font-size="12" fill="#333">Ready</text>
+    <rect y="362" width="640" height="38" fill="#c0c0c0"/>
+    <path d="M0 363h640" stroke="#fff" stroke-width="2"/>
+    <rect x="5" y="368" width="85" height="27" fill="#c0c0c0" stroke="#fff"/>
+    <path d="M89 368v27H5" fill="none" stroke="#000"/>
+    <text x="23" y="387" font-size="16" font-weight="bold">Start</text>
+    <rect x="100" y="368" width="200" height="27" fill="#dfdfdf" stroke="#808080"/>
+    <text x="112" y="387" font-size="13">Trinity Blog Framework</text>
+    <text x="580" y="387" font-size="13">09:58</text>
+  </g>
+</svg>
