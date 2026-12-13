@@ -44,7 +44,6 @@ GitHub 源码仓库：<https://github.com/YurizonoMika/TrinityPlugins>
 | Liquid Glass | `liquid-glass` | v2.0.5 | 主题 | Apple Liquid Glass 主题 |
 | Material Design 2 | `material-design-2` | v1.0.4 | 主题 | Material Design 2主题（说实话我感觉 MD2 比 MD3 好看，Android10 唉唉） |
 | Windows 11 Fluent | `win11-fluent` | v1.4.8 | 主题 | Windows 11 Fluent Design 风格主题 |
-
 | Windows 98 | `windows-98` | v1.0.0 | 主题 | 经典灰色立体窗口、蓝色标题栏与青绿色桌面，支持三套配色。 |
 
 ## 仓库结构
